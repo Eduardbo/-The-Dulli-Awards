@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/css/style.css">  <!--CSS-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300&family=Lato:ital,wght@1,900&display=swap" rel="stylesheet">
+    <title>DulliDay</title>
+</head>
+<body>
+
+    <!--Cursor-->
+    <div class="cursor-dot" data-cursor-dot></div>
+
+    <section>
+        
+         <div class="parallax-layer fixed-layer"></div>
+         <div class="parallax-layer moving-layer"></div>
+
+        <sectionTitlle class="hiddenTitle">
+
+            <div class="hiddenTitle">
+                <h1>The</h1>
+                <h1>Dulli</h1>
+                <h1>Awards</h1>
+            </div>
+            
+           <div class="hiddenTitle poema DivBar logos"> 
+                <p class="fraseTexto">❝ Uma coleção dos melhores momentos❞ </p>
+           </div>
+        
+        </sectionTitlle>
+
+    </section>
+
+    <section class="hidden fraseTexto">
+        <h2>2 anos de DulliDay</h2>
+        <p>Ao longo de dois anos e um mês ( 1 ano ) meu amor por você só tem aumententado.
+             Pensando nisso compilei uma coleção de todas as nossas memórias mais preciosas, como prova do afeto que compartilhamos</p>
+             <p>Bem vinda ao Dulli Awards!</p>
+    </section>
+        
+    <section class="hidden">
+
+        <div class="slider">
+            <div class="slides">
+                <!--Radio buttons-->
+                <input type="radio" name="radio-btn" id="radio1">
+                <input type="radio" name="radio-btn" id="radio2">
+                <input type="radio" name="radio-btn" id="radio3">
+    
+                <!--Slides Img-->
+                <div class="slide first">
+                    <img src="./src/midia/fotos/1.JPG" alt="img-1" >
+                </div>
+    
+                <div class="slide">
+                    <img src="./src/midia/fotos/2.JPG" alt="img-1" >
+                </div>
+                
+                <div class="slide">
+                    <img src="./src/midia/fotos/3.JPG" alt="img-1" >
+                </div>
+    
+                <!--Navigation auto-->
+                <div class="navigation-auto">
+                    <div class="auto-btn1"></div>
+                    <div class="auto-btn2"></div>
+                    <div class="auto-btn3"></div>
+                </div>
+    
+            </div>
+    
+            <div class="manual-navigation">
+                <label for="radio1" class="manual-btn"></label>
+                <label for="radio2" class="manual-btn"></label>
+                <label for="radio3" class="manual-btn"></label>
+            </div>
+        </div>
+
+    </section>
+
+    </section>
+    
+    <h2 class="hidden titulo">Melhores Frases</h2>
+    <section class="hidden">
+       <frase class="fraseTexto">❝Queria que todas as subidas fossem uma descida❞</frase>
+       <frase class="fraseTexto">❝Eu namoro pra ser boiola❞</frase>
+       <frase class="fraseTexto">❝Não aguento gente que quer viver em paz❞</frase>
+       <frase class="fraseTexto">❝Estou a um passo do arraso❞</frase>
+       
+    </section>
+
+    <section class="hidden">
+        <h2 class="titulo">As melhores cartinhas</h2>
+         
+        <div class="logos">
+
+            <div class="hidden cardDrawings">
+                <img class="foto" src="./src/midia/fotos/foto2.jpeg">
+            </div>
+
+            <div class="hidden cardDrawings">
+                <img class="foto" src="./src/midia/fotos/pokeGuilli.jpg">
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="hidden">
+        <h2 class=" titulo">As músicas que sempre ouço e é impossível não pensar em você</h2>
+
+        <div class="logos">
+
+            <div class="cardVideo" onmouseover="playAudio(this)" onmouseout="stopAudio(this)">
+                <img src="./src/midia/fotos/spaceSong.jpg" class="drawings">
+                <audio class="audio">
+                    <source src="./src/midia/musica/Beach House - Space Song.mp3" type="audio/mp3">
+                </audio>
+            </div>
+
+            <div class="cardVideo" onmouseover="playAudio(this)" onmouseout="stopAudio(this)">
+                <img src="./src/midia/fotos/meGutasTu.jpg" class="drawings">
+                <audio class="audio">
+                    <source src="./src/midia/musica/meGustaTu.mp3" type="audio/mp3">
+                </audio>
+            </div>
+
+            <div class="cardVideo" onmouseover="playAudio(this)" onmouseout="stopAudio(this)">
+                <img src="./src/midia/fotos/myAlcoholicF.jpg" class="drawings">
+                <audio class="audio">
+                    <source src="./src/midia/musica/My Alcoholic Friends.mp3" type="audio/mp3">
+                </audio>
+            </div>
+
+            <div class="cardVideo" onmouseover="playAudio(this)" onmouseout="stopAudio(this)">
+                <img src="./src/midia/fotos/theSuburbs.jpg" class="drawings">
+                <audio class="audio">
+                    <source src="./src/midia/musica/The Suburbs - Arcade Fire.mp3" type="audio/mp3">
+                </audio>
+            </div>
+
+        </div>
+       
+    </section>
+    
+
+    <section class="hidden">
+        
+        <h2 class="titulo">Os melhores Desenhos feitos por nós</h2>
+
+        <div class="hidden logos2">
+
+            <div class="hidden cardDrawings">
+                <img class="drawings" src="./src/midia/fotos/guilliTwo.JPG">
+            </div>
+
+            <div class="hidden cardDrawings">
+                <img class="drawings" src="./src/midia/fotos/duOne.jpg">
+            </div>
+            
+            <div class="hidden cardDrawings">
+                <img class="drawings" src="./src/midia/fotos/guilliOne.JPG">
+            </div>
+            
+            <div class="hidden cardDrawings">
+                <img class="drawings" src="./src/midia/fotos/duTwo.jpg">
+            </div>
+
+        </div>
+
+    </section>
+
+    
+    <section>
+        <h2 class="hidden titulo">Os melhores vídeos</h2>
+        <br><br>
+
+        <div class="hidden logos2">
+
+            <div class="cardVideo" onmouseover="playVideo(this)" onmouseout="stopVideo(this)">
+                <video src="./src/midia/video/videoOne.MOV" class="video"></video>
+            </div>
+
+            <div class="cardVideo" onmouseover="playVideo(this)" onmouseout="stopVideo(this)">
+                <video src="./src/midia/video/videoTree.MOV" class="video"></video>
+            </div>
+
+            <div class="cardVideo" onmouseover="playVideo(this)" onmouseout="stopVideo(this)">
+                <video src="./src/midia/video/videoTwo.MOV" class="video"></video>
+            </div>
+
+        </div>
+
+        <div class="hidden logos2" style="margin-top: 7%;">
+
+            <div class="cardVideo" onmouseover="playVideo(this)" onmouseout="stopVideo(this)">
+                <video src="./src/midia/video/top5.MOV" class="video"></video>
+            </div>
+
+            <div class="cardVideo" onmouseover="playVideo(this)" onmouseout="stopVideo(this)">
+                <video src="./src/midia/video/capKut.MOV" class="video"></video>
+            </div>
+
+            <div class="cardVideo" onmouseover="playVideo(this)" onmouseout="stopVideo(this)">
+                <video src="./src/midia/video/capKut2.MOV" class="video"></video>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="hidden">
+        
+        <p class="fraseTexto"> Guiguilli, quero expressar toda a gratidão que sinto por você ser a razão da minha felicidade. 
+            Sei que nem sempre sou fácil de lidar, e a distância só complica as coisas.
+            Agradeço pela sua paciência e compreensão. 
+            Prometo me esforçar a cada dia para melhorar um pouco mais e garantir que você seja extremamente feliz todos os dias.
+            Você é especial e merece todo o amor e carinho do mundo. 
+            Obrigado por fazer parte da minha vida.
+        </p>
+        <p class="fraseTexto">
+            Eu te amo muito 💜
+        </p>
+        <p class="fraseTexto">
+            De: Dudu 
+            <br>
+            Para: Guiguilli
+        </p>
+       
+    </section>
+
+      
+</body>
+<script src="./src/script.js" defer></script>
+
+</html>
